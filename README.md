@@ -76,11 +76,17 @@ kalkulator-dotacji-oze/
 
 ## 🔗 Źródła i powiązane zasoby
 
-- [CzystePowietrzeDotacje.pl](https://czystepowietrze-dotacje.pl) — portal informacyjny o dotacjach OZE
+- [czystepowietrze-dotacje.pl](https://czystepowietrze-dotacje.pl) — portal informacyjny o dotacjach OZE
 - [Czyste Powietrze – zasady 2026](https://czystepowietrze-dotacje.pl/dotacje/czyste-powietrze-2026/)
 - [Jak złożyć wniosek krok po kroku](https://czystepowietrze-dotacje.pl/poradniki/jak-zlozyc-wniosek-czyste-powietrze/)
-- [Fotowoltaika – ile kosztuje?](https://czystepowietrze-dotacje.pl/poradniki/fotowoltaika-ile-kosztuje/)
+- [rynek-oze.pl](https://rynek-oze.pl/) — poradniki o pompach ciepła: dobór mocy, koszty, instalacja
+- [prawodoenergii.pl](https://prawodoenergii.pl/) — przepisy OZE, net billing, prawa prosumenta
 - [Oficjalny program NFOŚiGW](https://czystepowietrze.gov.pl)
+
+### 🛠️ Powiązane narzędzia
+
+- [kalkulator-pompy-ciepla](https://github.com/magicMikel/kalkulator-pompy-ciepla) — dobór mocy pompy ciepła dla domu jednorodzinnego
+- [prawo-oze-przewodnik](https://github.com/magicMikel/prawo-oze-przewodnik) — przepisy OZE w Polsce: net billing, prosument, pozwolenia
 
 ---
 
